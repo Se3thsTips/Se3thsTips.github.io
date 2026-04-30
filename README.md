@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -96,7 +96,7 @@
     <h2>Contact</h2>
     <div class="card">
       <p>Want tips, feedback, or want to collab? Reach out anytime.</p>
-      <p><strong>Email:</strong> youremail@example.com</p>
+      <p><strong>Email:</strong> Se3thyt@gmail.com</p>
     </div>
   </section>
 
